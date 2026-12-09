@@ -185,8 +185,14 @@
 
         <section class="pay-card in-person" aria-labelledby="inperson">
             <h2 id="inperson">Paying another way</h2>
-            <p class="mt-2">You can pay in person at a stated meeting with cash or a personal check, with no processing fee. Checks can also be mailed to:</p>
-            <p class="mt-3"><strong>C.O. Jones York Rite</strong><br>P.O. Box 2201<br>Leander, TX 78646</p>
+            <p class="mt-2">You can pay in person at a stated meeting with cash or a personal check, with no processing fee.</p>
+            <p class="mt-3">Write a separate check to each body, for that body's amount only. One check can't cover both.</p>
+            <ul class="mt-3" style="list-style:disc;padding-left:1.4rem">
+                <li>Chapter dues and fees: <strong>CO Jones Chapter No. 141</strong></li>
+                <li>Council dues and fees: <strong>CO Jones Council No. 86</strong></li>
+            </ul>
+            <p class="mt-3">Checks can also be mailed to:</p>
+            <p class="mt-2"><strong>C.O. Jones York Rite</strong><br>P.O. Box 2201<br>Leander, TX 78646</p>
         </section>
     </main>
 
@@ -208,9 +214,10 @@
         feePercent: 3.49,
         feeFixed: 0.49,
 
-        // Formspree form that emails the Secretary/Recorder a copy of each payment.
+        // Google Apps Script web app (deployed under secretarycojones@gmail.com) that
+        // emails the Secretary/Recorder a copy of each payment. See apps-script/Code.gs.
         // Leave '' to skip (PayPal still emails the account owner).
-        notifyFormspree: '',
+        notifyUrl: '',
 
         duesYear: '2027',
     };
@@ -359,16 +366,18 @@
             member_email: $('member-email').value.trim(),
             member_phone: $('member-phone').value.trim(),
             note: $('member-note').value.trim(),
+            mode: CONFIG.sandbox ? 'sandbox' : 'live',
         };
     }
 
     async function notify(data) {
-        if (!CONFIG.notifyFormspree) return;
+        if (!CONFIG.notifyUrl) return;
         try {
-            await fetch(CONFIG.notifyFormspree, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                body: JSON.stringify({ _subject: `Payment: ${data.item} - ${data.member_name}`, ...data }),
+            // text/plain avoids a CORS preflight, which Apps Script doesn't answer
+            await fetch(CONFIG.notifyUrl, {
+                method: 'POST', mode: 'no-cors',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(data),
             });
         } catch (e) { /* PayPal still emails the account owner */ }
     }

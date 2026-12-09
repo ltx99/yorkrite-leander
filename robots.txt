@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /_build/
+Disallow: /commandery/118/
+
+Sitemap: https://yorkriteleander.org/sitemap.xml

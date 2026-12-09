@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>York Rite Leander - Royal Arch, Cryptic, and Knight Templar Masonry in Leander Texas</title>
+    <meta name="description" content="York Rite Masonry in Leander, Texas: C.O. Jones Chapter No. 141 Royal Arch Masons, C.O. Jones Council No. 86 Cryptic Masons, and Leander Commandery No. 118 Knights Templar. Meeting nights, upcoming events, and how to join.">
+    <link rel="canonical" href="https://yorkriteleander.org/">
+
+    <!-- Icons -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="York Rite">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#1a202c">
+
+    <!-- Social sharing -->
+    <meta property="og:title" content="York Rite Leander - Royal Arch, Cryptic, and Knight Templar Masonry">
+    <meta property="og:description" content="York Rite Masonry in Leander, Texas: Royal Arch Masons, Cryptic Masons, and Knights Templar. Meeting nights, upcoming events, and how to join.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yorkriteleander.org/">
+    <meta property="og:image" content="https://yorkriteleander.org/assets/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="York Rite Leander: Royal Arch Masons, Cryptic Masons, Knights Templar">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Styles (built from assets/src/site.src.css) -->
+    <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/site.css">
+    <script>document.documentElement.classList.replace('no-js', 'js');</script>
+    <style>
+        body {
+            background-color: #1a202c;
+            color: #e2e8f0;
+        }
+        .container {
+            max-width: 1200px;
+        }
+        /* Sections fade in only when JavaScript is running, so content is never hidden without it */
+        .js .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .js .fade-in.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Keep section headings clear of the fixed header when jumping to them */
+        section[id] {
+            scroll-margin-top: 5rem;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .js .fade-in { opacity: 1; transform: none; transition: none; }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "York Rite Leander",
+      "url": "https://yorkriteleander.org/",
+      "logo": "https://yorkriteleander.org/assets/icons/icon-512.png",
+      "image": "https://yorkriteleander.org/assets/share.jpg",
+      "description": "The York Rite bodies serving Leander, Texas: C.O. Jones Chapter No. 141 Royal Arch Masons, C.O. Jones Council No. 86 Cryptic Masons, and Leander Commandery No. 118 Knights Templar.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "201 Sonny Dr",
+        "addressLocality": "Leander",
+        "addressRegion": "TX",
+        "postalCode": "78641",
+        "addressCountry": "US"
+      }
+    }
+    </script>
+</head>
+<body class="antialiased">
+
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:rounded-lg focus:bg-yellow-500 focus:px-4 focus:py-2 focus:font-bold focus:text-gray-900">Skip to main content</a>
+
+    <!-- Site navigation (same on every page) -->
+    <header class="bg-[#2d3748] shadow-lg sticky top-0 w-full z-50">
+        <nav class="mx-auto max-w-[1200px] px-3 sm:px-4 py-3 flex justify-between items-center" aria-label="Main">
+            <a href="./" class="flex items-center gap-2 sm:gap-3 text-lg sm:text-2xl xl:text-3xl font-bold text-yellow-500 hover:text-yellow-400 transition-colors duration-300">
+                <img src="assets/logo-emblems.png" alt="" width="137" height="50" class="h-7 sm:h-10 xl:h-12 w-auto shrink-0">
+                <span class="whitespace-nowrap">York Rite Leander</span>
+            </a>
+            <div class="hidden lg:flex items-center gap-4 xl:gap-6">
+                <a href="./" aria-current="page" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-yellow-400 underline underline-offset-8 decoration-2">Home</a>
+                <a href="chapter/" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Chapter</a>
+                <a href="council/" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Council</a>
+                <a href="commandery/" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Commandery</a>
+                <a href="#calendar" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Events</a>
+                <a href="#contact" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Contact</a>
+                <a href="YorkRitePetition.pdf" target="_blank" rel="noopener" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Join</a>
+            </div>
+            <button id="menu-btn" type="button" class="lg:hidden flex items-center gap-2 rounded-lg border border-gray-500 px-3 py-2 text-white font-semibold" aria-controls="mobile-menu" aria-expanded="false" aria-label="Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                <span class="hidden min-[400px]:inline">Menu</span>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="lg:hidden hidden bg-[#2d3748] px-4 pb-2 border-t border-gray-700">
+            <a href="./" aria-current="page" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-yellow-400 underline underline-offset-8 decoration-2">Home</a>
+            <a href="chapter/" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Chapter</a>
+            <a href="council/" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Council</a>
+            <a href="commandery/" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Commandery</a>
+            <a href="#calendar" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Events</a>
+            <a href="#contact" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Contact</a>
+            <a href="YorkRitePetition.pdf" target="_blank" rel="noopener" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Join</a>
+        </div>
+    </header>
+
+
+    <!-- Main Hero Section -->
+    <section id="main" class="min-h-[70vh] py-12 flex items-center justify-center text-center bg-gray-900 bg-cover bg-center" style="background-image: url('hero.webp');">
+        <div class="bg-black bg-opacity-60 p-8 rounded-2xl shadow-xl backdrop-blur-sm mx-4 fade-in">
+            <h1 class="text-4xl sm:text-5xl md:text-7xl text-yellow-500 font-bold mb-4 leading-tight">
+                York Rite Leander
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300">
+                Continuing the Masonic journey in the heart of Texas.
+            </p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-[#1f2937] fade-in">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl text-center font-bold text-yellow-500 mb-12">Who We Are</h2>
+            <div class="max-w-3xl mx-auto text-lg text-center leading-relaxed space-y-4">
+                <p>York Rite is one of the oldest and most widely practiced appendant bodies of Freemasonry.</p>
+                <p>It is a series of progressive degrees beyond the three degrees of Symbolic Masonry: Entered Apprentice, Fellow Craft, and Master Mason.</p>
+                <p>Our bodies in Leander, Texas, are dedicated to the tenets of Freemasonry and the principles of brotherly love, relief, and truth.</p>
+                <p>Through rich and historical degrees, we delve deeper into the legends and teachings of Freemasonry, giving our members further light and a deeper understanding of its moral lessons.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Three Bodies Section -->
+    <section id="bodies" class="py-20 bg-[#1a202c] fade-in">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl text-center font-bold text-yellow-500 mb-16">The Three Bodies of York Rite</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- Royal Arch Masons -->
+                <div class="bg-[#2d3748] rounded-2xl p-6 lg:p-8 shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-1 flex flex-col items-center text-center">
+                    <img src="chapter/emblem.png" alt="Royal Arch Masons Emblem" width="80" height="80" loading="lazy" class="mx-auto mb-4 w-20 h-20 rounded-full bg-white border-2 border-yellow-500">
+                    <h3 class="text-2xl font-bold text-yellow-500 mb-4">Royal Arch Masons</h3>
+                    <p class="text-base leading-relaxed text-gray-300 mb-6 flex-grow">
+                        The Chapter of Royal Arch Masons is the first body of the York Rite. Its degrees continue the symbolic journey begun in the Blue Lodge, providing the candidate with the "lost word" and a deeper understanding of the Master Mason degree. It is often referred to as the "completion of Ancient Craft Masonry."
+                    </p>
+                    <div class="mt-auto w-full">
+                        <a href="chapter/" class="block bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-lg hover:bg-yellow-400 transition-colors duration-300">Learn More</a>
+                        <div class="mt-2 grid gap-2">
+                            <a href="pay/?item=dues-chapter" class="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border-2 border-yellow-500 py-1.5 px-3 font-bold text-yellow-400 hover:bg-yellow-500 hover:text-gray-900 focus-visible:bg-yellow-500 focus-visible:text-gray-900 transition-colors duration-300" aria-label="Pay C.O. Jones Chapter dues">
+                                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg>
+                                <span>Pay Dues</span>
+                            </a>
+                            <a href="https://www.facebook.com/groups/1530814337117428/" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border-2 border-yellow-500 py-1.5 px-3 font-bold text-yellow-400 hover:bg-yellow-500 hover:text-gray-900 focus-visible:bg-yellow-500 focus-visible:text-gray-900 transition-colors duration-300" aria-label="C.O. Jones Chapter on Facebook">
+                                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.265h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+                                <span>Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cryptic Masons -->
+                <div class="bg-[#2d3748] rounded-2xl p-6 lg:p-8 shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-1 flex flex-col items-center text-center">
+                    <img src="council/emblem.png" alt="Cryptic Masons Emblem" width="80" height="80" loading="lazy" class="mx-auto mb-4 w-20 h-20 rounded-full bg-white border-2 border-yellow-500">
+                    <h3 class="text-2xl font-bold text-yellow-500 mb-4">Cryptic Masons</h3>
+                    <p class="text-base leading-relaxed text-gray-300 mb-6 flex-grow">
+                        The Council of Cryptic Masons is the next step in the York Rite. These degrees deal with the legendary history of the Craft, particularly the preservation of important knowledge and treasures from King Solomon's Temple. The degrees teach valuable lessons about faithfulness and the importance of guardianship.
+                    </p>
+                    <div class="mt-auto w-full">
+                        <a href="council/" class="block bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-lg hover:bg-yellow-400 transition-colors duration-300">Learn More</a>
+                        <div class="mt-2 grid gap-2">
+                            <a href="pay/?item=dues-council" class="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border-2 border-yellow-500 py-1.5 px-3 font-bold text-yellow-400 hover:bg-yellow-500 hover:text-gray-900 focus-visible:bg-yellow-500 focus-visible:text-gray-900 transition-colors duration-300" aria-label="Pay C.O. Jones Council dues">
+                                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg>
+                                <span>Pay Dues</span>
+                            </a>
+                            <a href="https://www.facebook.com/groups/1530814337117428/" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border-2 border-yellow-500 py-1.5 px-3 font-bold text-yellow-400 hover:bg-yellow-500 hover:text-gray-900 focus-visible:bg-yellow-500 focus-visible:text-gray-900 transition-colors duration-300" aria-label="C.O. Jones Council on Facebook">
+                                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.265h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+                                <span>Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Knights Templar -->
+                <div class="bg-[#2d3748] rounded-2xl p-6 lg:p-8 shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-1 flex flex-col items-center text-center">
+                    <img src="commandery/emblem.png" alt="Knights Templar Emblem" width="80" height="80" loading="lazy" class="mx-auto mb-4 w-20 h-20 rounded-full bg-white border-2 border-yellow-500">
+                    <h3 class="text-2xl font-bold text-yellow-500 mb-4">Knights Templar</h3>
+                    <p class="text-base leading-relaxed text-gray-300 mb-6 flex-grow">
+                        The Commandery of Knights Templar is a Christian-oriented Masonic Order. Unlike the previous degrees, which reenact ancient Israelite themes, the Commandery degrees are based on the history and spirit of the medieval Crusades and the original Knights Templar. It is a chivalric order dedicated to the defense of the Christian faith.
+                    </p>
+                    <div class="mt-auto w-full">
+                        <a href="commandery/" class="block bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-lg hover:bg-yellow-400 transition-colors duration-300">Learn More</a>
+                        <div class="mt-2 grid gap-2">
+                            <a href="https://checkout.square.site/merchant/MLQPFKBYMVBZ2/checkout/XQVJ62A745F33XK7CAB5M6Z7" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border-2 border-yellow-500 py-1.5 px-3 font-bold text-yellow-400 hover:bg-yellow-500 hover:text-gray-900 focus-visible:bg-yellow-500 focus-visible:text-gray-900 transition-colors duration-300" aria-label="Pay Leander Commandery dues">
+                                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg>
+                                <span>Pay Dues</span>
+                            </a>
+                            <a href="https://www.facebook.com/61567864806934/" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border-2 border-yellow-500 py-1.5 px-3 font-bold text-yellow-400 hover:bg-yellow-500 hover:text-gray-900 focus-visible:bg-yellow-500 focus-visible:text-gray-900 transition-colors duration-300" aria-label="Leander Commandery on Facebook">
+                                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.265h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+                                <span>Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar of Events Section - Now Dynamic -->
+    <section id="calendar" class="py-20 bg-[#1f2937] fade-in">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl text-center font-bold text-yellow-500 mb-12">Upcoming Events</h2>
+            <!-- Next stated meetings: filled in by JavaScript from the regular meeting schedule -->
+            <div id="next-meetings" class="max-w-3xl mx-auto grid gap-6 sm:grid-cols-2 mb-4"></div>
+            <p class="max-w-3xl mx-auto text-center text-gray-300 mb-10">
+                All meetings are at the Leander Masonic Center,
+                <a href="https://maps.google.com/?q=201+Sonny+Dr,+Leander,+TX+78641" target="_blank" rel="noopener" class="text-yellow-500 hover:text-yellow-400 underline underline-offset-4">201 Sonny Dr, Leander, TX 78641</a>.
+            </p>
+            <!-- Subscribe once: the regular meeting nights from meetings.ics -->
+            <div class="max-w-3xl mx-auto bg-[#2d3748] rounded-2xl p-6 shadow-xl text-center mb-10">
+                <p class="text-xl font-bold text-white">Put every meeting on your phone's calendar</p>
+                <p class="text-gray-300 mt-2">Subscribe once and the Chapter, Council, Commandery and York Rite practice nights show up on your calendar automatically.</p>
+                <div class="mt-5 flex flex-col sm:flex-row gap-3 justify-center">
+                    <a href="webcal://yorkriteleander.org/meetings.ics" class="inline-block bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-lg hover:bg-yellow-400 transition-colors duration-300">iPhone, iPad, Mac or Outlook</a>
+                    <a href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fyorkriteleander.org%2Fmeetings.ics" target="_blank" rel="noopener" class="inline-block bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-lg hover:bg-yellow-400 transition-colors duration-300">Google Calendar or Android</a>
+                </div>
+                <p class="text-sm text-gray-400 mt-4">Special events (inspections, degree nights, Grand sessions) are listed below. Add those one at a time.</p>
+            </div>
+            <div class="max-w-3xl mx-auto bg-[#2d3748] rounded-2xl p-5 sm:p-8 shadow-xl">
+                <!-- Placeholder for dynamically loaded events -->
+                <div id="events-list" class="space-y-6">
+                    <!-- Events will be injected here by JavaScript -->
+                    <p class="text-center text-gray-400">Loading events...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-20 bg-[#1a202c] fade-in">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl text-center font-bold text-yellow-500 mb-12">Contact Us</h2>
+            <div class="max-w-2xl mx-auto grid gap-6 sm:grid-cols-2 mb-8 text-center sm:text-left">
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-wider text-gray-400">Meeting place</p>
+                    <p class="text-white">Leander Masonic Center<br>201 Sonny Dr<br>Leander, TX 78641</p>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-wider text-gray-400">Mailing address</p>
+                    <p class="text-white">P.O. Box 2201<br>Leander, TX 78646</p>
+                </div>
+            </div>
+            <div class="max-w-2xl mx-auto bg-[#2d3748] rounded-2xl p-5 sm:p-8 shadow-xl">
+                <!-- Messages are delivered by Formspree -->
+                <form action="https://formspree.io/f/xjkejpvo" method="POST">
+                    <input type="hidden" name="_subject" value="Message from the York Rite Leander website">
+                    <!-- Spam trap: hidden from people, bots fill it in and Formspree discards the message -->
+                    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+                    <div class="mb-6">
+                        <label for="name" class="block text-white font-semibold mb-2">Name</label>
+                        <input type="text" id="name" name="name" class="w-full p-3 rounded-lg bg-[#1a202c] border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-white font-semibold mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="w-full p-3 rounded-lg bg-[#1a202c] border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="subject" class="block text-white font-semibold mb-2">Subject</label>
+                        <input type="text" id="subject" name="subject" class="w-full p-3 rounded-lg bg-[#1a202c] border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-white font-semibold mb-2">Message</label>
+                        <textarea id="message" name="message" rows="5" class="w-full p-3 rounded-lg bg-[#1a202c] border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-yellow-500 text-gray-900 font-bold py-3 rounded-lg hover:bg-yellow-400 transition-colors duration-300 shadow-md">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a202c] py-8 text-center text-gray-400 border-t border-gray-700">
+        <p>&copy; <span id="year">2026</span> York Rite Leander. All rights reserved.</p>
+        <p class="mt-2">Proudly serving the Leander, Texas community.</p>
+        <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center items-center">
+            <a href="https://www.facebook.com/groups/1530814337117428/" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border-2 border-yellow-500 py-1.5 px-3 font-bold text-yellow-400 hover:bg-yellow-500 hover:text-gray-900 focus-visible:bg-yellow-500 focus-visible:text-gray-900 transition-colors duration-300 w-64" aria-label="C.O. Jones Chapter and Council on Facebook">
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.265h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+                <span>Chapter &amp; Council</span>
+            </a>
+            <a href="https://www.facebook.com/61567864806934/" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border-2 border-yellow-500 py-1.5 px-3 font-bold text-yellow-400 hover:bg-yellow-500 hover:text-gray-900 focus-visible:bg-yellow-500 focus-visible:text-gray-900 transition-colors duration-300 w-64" aria-label="Leander Commandery on Facebook">
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.265h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+                <span>Commandery</span>
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        // --- CALENDAR LOGIC START ---
+        // Google Sheet published as CSV: File > Share > Publish to web > (Sheet1) > Comma-separated values.
+        const SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRW5mwwEH7P2QZ98QHGDyPhCsxxHI_Bt9t-iyAEhBwfvGnDKEtNcbCr9KozTpOBQHaeGiBcfU7-usiK/pub?gid=482615296&single=true&output=csv';
+
+        const MAX_EVENTS = 6;      // how many upcoming events to show
+        const MONTHS_AHEAD = 3;    // how far ahead to generate regular meetings
+        const HOME = 'Leander Masonic Center';
+        const HOME_ADDRESS = 'Leander Masonic Center, 201 Sonny Dr, Leander, TX 78641';
+        const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+        // Regular meetings are generated here, never typed into the sheet.
+        // week = which Thursday of the month; month is 1-12.
+        // A sheet row on the same date and start time replaces the generated meeting
+        // (use that for an Inspection, a cancellation notice, or a time change).
+        // onHoliday: 'skip' leaves the night off the list on a major holiday;
+        //            'flag' still lists it with a "confirm before attending" note.
+        const REGULAR_MEETINGS = [
+            {
+                week: 2, start: '19:00', end: '21:00',
+                body: (month) => month % 2 === 1 ? 'C.O. Jones Chapter No. 141' : 'C.O. Jones Council No. 86',
+                note: '2nd Thursday. Chapter opens in odd months, Council in even months.',
+                title: (month) => month % 2 === 1 ? 'C.O. Jones Chapter No. 141 Stated Meeting' : 'C.O. Jones Council No. 86 Stated Meeting',
+                description: 'Stated meeting. Chapter opens in odd months, Council in even months.',
+                onHoliday: 'flag'
+            },
+            {
+                week: 3, start: '19:00', end: '21:00',
+                body: () => 'Leander Commandery No. 118',
+                note: '3rd Thursday.',
+                title: () => 'Leander Commandery No. 118 Stated Conclave',
+                description: 'Stated conclave of Leander Commandery No. 118.',
+                onHoliday: 'flag'
+            },
+            {
+                week: 4, start: '19:00', end: '21:00',
+                title: () => 'York Rite Practice',
+                description: 'York Rite practice night.',
+                onHoliday: 'skip'   // e.g. the 4th Thursday of November is always Thanksgiving
+            }
+        ];
+
+        const pad = (n) => String(n).padStart(2, '0');
+        const ymd = (d) => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}`;
+        const calStamp = (d) => `${ymd(d)}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+        const hhmm = (d) => `${pad(d.getHours())}:${pad(d.getMinutes())}`;
+
+        // Escape sheet text before it goes into the page
+        const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, c => (
+            { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+        ));
+
+        // Accepts 2026-01-24 or 1/24/2026; returns YYYY-MM-DD or ''
+        const parseDate = (value) => {
+            const v = String(value ?? '').trim();
+            let m = v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+            if (m) return `${m[1]}-${pad(m[2])}-${pad(m[3])}`;
+            m = v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+            if (m) return `${m[3]}-${pad(m[1])}-${pad(m[2])}`;
+            return '';
+        };
+
+        // Accepts 8:00, 08:00, 19:00:00 or 7:00 PM; returns HH:MM or '' when blank/invalid
+        const normalizeTime = (value) => {
+            const m = String(value ?? '').trim().match(/^(\d{1,2}):(\d{2})(?::\d{2})?\s*([ap])?\.?\s*m?\.?$/i);
+            if (!m) return '';
+            let hour = parseInt(m[1], 10);
+            const minute = parseInt(m[2], 10);
+            if (m[3]) {
+                if (hour < 1 || hour > 12) return '';
+                hour = (hour % 12) + (m[3].toLowerCase() === 'p' ? 12 : 0);
+            }
+            if (hour > 23 || minute > 59) return '';
+            return `${pad(hour)}:${pad(minute)}`;
+        };
+
+        const formatTime = (time) => {
+            const [h, m] = time.split(':');
+            const hour = parseInt(h, 10);
+            return `${hour % 12 || 12}:${m} ${hour >= 12 ? 'PM' : 'AM'}`;
+        };
+
+        // Minimal CSV reader (handles quoted fields, commas and line breaks inside quotes)
+        const parseCsv = (text) => {
+            const rows = [];
+            let row = [], field = '', inQuotes = false;
+            for (let i = 0; i < text.length; i++) {
+                const c = text[i];
+                if (inQuotes) {
+                    if (c === '"') {
+                        if (text[i + 1] === '"') { field += '"'; i++; } else inQuotes = false;
+                    } else field += c;
+                } else if (c === '"') inQuotes = true;
+                else if (c === ',') { row.push(field); field = ''; }
+                else if (c === '\n' || c === '\r') {
+                    if (c === '\r' && text[i + 1] === '\n') i++;
+                    row.push(field); rows.push(row); row = []; field = '';
+                } else field += c;
+            }
+            if (field || row.length) { row.push(field); rows.push(row); }
+            return rows;
+        };
+
+        // Map sheet column headings (Title, Date, Start Time, End Time, Location, Description) to fields
+        const HEADER_MAP = { title: 'title', date: 'date', starttime: 'startTime', start: 'startTime',
+                             endtime: 'endTime', end: 'endTime', location: 'location', description: 'description' };
+        const csvToRows = (text) => {
+            const [header = [], ...lines] = parseCsv(text);
+            const keys = header.map(h => HEADER_MAP[String(h).toLowerCase().replace(/[^a-z]/g, '')] || null);
+            return lines.map(cells => {
+                const row = {};
+                keys.forEach((key, i) => { if (key) row[key] = cells[i] ?? ''; });
+                return row;
+            });
+        };
+
+        const buildEvent = ({ title, description, location, date, startTime, endTime }) => {
+            const day = new Date(`${date}T00:00:00`);
+            let start = null, end;
+            if (startTime) {
+                start = new Date(`${date}T${startTime}:00`);
+                end = endTime ? new Date(`${date}T${endTime}:00`) : null;
+                if (!end || end <= start) end = new Date(start.getTime() + 60 * 60 * 1000); // default 1 hour
+            } else {
+                end = new Date(`${date}T23:59:59`); // no time given: treat as all-day
+            }
+            return { title, description, location: location || HOME, day, start, end, holiday: holidayName(day) };
+        };
+
+        // Sheet rows -> events; rows without a title or a valid date are skipped
+        const sheetToEvents = (rows) => rows
+            .map(row => ({ row, date: parseDate(row?.date), title: String(row?.title ?? '').trim() }))
+            .filter(({ date, title }) => date && title)
+            .map(({ row, date, title }) => buildEvent({
+                title,
+                date,
+                description: String(row.description ?? '').trim(),
+                location: String(row.location ?? '').trim(),
+                startTime: normalizeTime(row.startTime),
+                endTime: normalizeTime(row.endTime)
+            }));
+
+        // Date of the nth Thursday of a month (monthIndex 0-11)
+        const nthThursday = (year, monthIndex, n) => {
+            const first = new Date(year, monthIndex, 1);
+            const offset = (4 - first.getDay() + 7) % 7;
+            return new Date(year, monthIndex, 1 + offset + 7 * (n - 1));
+        };
+
+        // Major holidays that can land on a Thursday meeting night
+        const holidayName = (d) => {
+            const m = d.getMonth() + 1, day = d.getDate();
+            if (m === 1 && day === 1) return "New Year's Day";
+            if (m === 7 && day === 4) return 'Independence Day';
+            if (m === 12 && day === 24) return 'Christmas Eve';
+            if (m === 12 && day === 25) return 'Christmas Day';
+            if (m === 12 && day === 31) return "New Year's Eve";
+            if (m === 11 && d.getDay() === 4 && day >= 22 && day <= 28) return 'Thanksgiving';
+            return '';
+        };
+
+        const generateMeetings = () => {
+            const events = [];
+            const today = new Date();
+            for (let i = 0; i <= MONTHS_AHEAD; i++) {
+                const first = new Date(today.getFullYear(), today.getMonth() + i, 1);
+                const month = first.getMonth() + 1;
+                REGULAR_MEETINGS.forEach(meeting => {
+                    const d = nthThursday(first.getFullYear(), first.getMonth(), meeting.week);
+                    if (holidayName(d) && meeting.onHoliday === 'skip') return;
+                    const date = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+                    const event = buildEvent({
+                        title: meeting.title(month),
+                        description: meeting.description,
+                        location: HOME,
+                        date, startTime: meeting.start, endTime: meeting.end
+                    });
+                    event.week = meeting.week;
+                    event.body = meeting.body ? meeting.body(month) : '';
+                    event.note = meeting.note || '';
+                    events.push(event);
+                });
+            }
+            return events;
+        };
+
+        const calendarLink = (event) => {
+            const dates = event.start
+                ? `${calStamp(event.start)}/${calStamp(event.end)}`
+                : (() => { const next = new Date(event.day); next.setDate(next.getDate() + 1); return `${ymd(event.day)}/${ymd(next)}`; })();
+            const params = new URLSearchParams({
+                action: 'TEMPLATE',
+                text: event.title,
+                ctz: 'America/Chicago',
+                details: event.description || event.title,
+                location: event.location === HOME ? HOME_ADDRESS : event.location
+            });
+            return `https://calendar.google.com/calendar/render?${params.toString()}&dates=${dates}`;
+        };
+
+        // ---- Apple / Outlook (.ics) for a single event ----
+        const CHICAGO_TZ = [
+            'BEGIN:VTIMEZONE', 'TZID:America/Chicago',
+            'BEGIN:DAYLIGHT', 'TZOFFSETFROM:-0600', 'TZOFFSETTO:-0500', 'TZNAME:CDT',
+            'DTSTART:19700308T020000', 'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU', 'END:DAYLIGHT',
+            'BEGIN:STANDARD', 'TZOFFSETFROM:-0500', 'TZOFFSETTO:-0600', 'TZNAME:CST',
+            'DTSTART:19701101T020000', 'RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU', 'END:STANDARD',
+            'END:VTIMEZONE'
+        ];
+        const icsText = (value) => String(value ?? '').replace(/\\/g, '\\\\').replace(/;/g, '\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+        const slugify = (value) => String(value).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'event';
+
+        const buildIcs = (event) => {
+            const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//York Rite Leander//Events//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', ...CHICAGO_TZ, 'BEGIN:VEVENT',
+                `UID:${ymd(event.day)}-${slugify(event.title)}@yorkriteleander.org`,
+                `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')}`];
+            if (event.start) {
+                lines.push(`DTSTART;TZID=America/Chicago:${calStamp(event.start)}`, `DTEND;TZID=America/Chicago:${calStamp(event.end)}`);
+            } else {
+                const next = new Date(event.day); next.setDate(next.getDate() + 1);
+                lines.push(`DTSTART;VALUE=DATE:${ymd(event.day)}`, `DTEND;VALUE=DATE:${ymd(next)}`);
+            }
+            lines.push(`SUMMARY:${icsText(event.title)}`,
+                       `DESCRIPTION:${icsText(event.description || event.title)}`,
+                       `LOCATION:${icsText(event.location === HOME ? HOME_ADDRESS : event.location)}`,
+                       'END:VEVENT', 'END:VCALENDAR');
+            // Calendar files wrap lines longer than 75 characters
+            const fold = (line) => line.length <= 74 ? line : line.match(/.{1,74}/g).join('\r\n ');
+            return lines.map(fold).join('\r\n') + '\r\n';
+        };
+
+        const downloadIcs = (event) => {
+            const blob = new Blob([buildIcs(event)], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = `${slugify(event.title)}-${ymd(event.day)}.ics`;
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+        };
+
+        let shownEvents = [];
+        document.getElementById('events-list')?.addEventListener('click', (e) => {
+            const button = e.target.closest('[data-ics]');
+            if (button) downloadIcs(shownEvents[Number(button.dataset.ics)]);
+        });
+
+        const renderEvents = (events) => {
+            const eventList = document.getElementById('events-list');
+            if (!eventList) return;
+
+            if (events.length === 0) {
+                eventList.innerHTML = '<p class="text-center text-gray-400">No upcoming events are scheduled right now. Please check back soon.</p>';
+                return;
+            }
+
+            shownEvents = events;
+            eventList.innerHTML = events.map((event, index) => {
+                const timeLabel = event.start ? formatTime(hhmm(event.start)) : 'Time TBA';
+                return `
+                    <div class="flex items-center space-x-4">
+                        <div class="flex-shrink-0 text-center w-14">
+                            <p class="text-sm font-semibold text-gray-400">${MONTHS[event.day.getMonth()]}</p>
+                            <p class="text-3xl font-bold text-yellow-500">${event.day.getDate()}</p>
+                            <p class="text-sm font-semibold text-gray-400">${event.day.getFullYear()}</p>
+                        </div>
+                        <div class="flex-grow min-w-0">
+                            <h3 class="text-xl font-bold text-white">${escapeHtml(event.title)}</h3>
+                            <p class="text-gray-300">${timeLabel} - ${escapeHtml(event.location)}</p>
+                            ${event.holiday ? `<p class="mt-1 text-sm font-semibold text-yellow-400">&#9888; ${event.holiday}: please confirm before attending</p>` : ''}
+                            <p class="mt-1 text-sm text-gray-400">
+                                Add to calendar:
+                                <a href="${escapeHtml(calendarLink(event))}" target="_blank" rel="noopener"
+                                   class="font-semibold text-yellow-500 hover:text-yellow-400 underline underline-offset-4">Google</a>
+                                <span aria-hidden="true">&middot;</span>
+                                <button type="button" data-ics="${index}"
+                                   class="font-semibold text-yellow-500 hover:text-yellow-400 underline underline-offset-4">Apple / Outlook</button>
+                            </p>
+                        </div>
+                    </div>`;
+            }).join('');
+        };
+
+        const loadSheetRows = async () => {
+            const response = await fetch(SHEET_CSV_URL, { cache: 'no-store' });
+            if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+            return csvToRows(await response.text());
+        };
+
+        const loadEvents = async () => {
+            // Regular meetings always show, even if the sheet can't be reached
+            let sheetEvents = [];
+            try {
+                sheetEvents = sheetToEvents(await loadSheetRows());
+            } catch (error) {
+                console.error('Could not load the events sheet:', error);
+            }
+
+            const slot = (e) => e.start ? `${ymd(e.day)}T${hhmm(e.start)}` : null;
+            const replaced = new Set(sheetEvents.map(slot).filter(Boolean));
+            const meetings = generateMeetings().filter(e => !replaced.has(slot(e)));
+
+            const now = Date.now();
+            const upcoming = [...meetings, ...sheetEvents]
+                .filter(e => e.end.getTime() > now)
+                .sort((a, b) => (a.start || a.day) - (b.start || b.day))
+                .slice(0, MAX_EVENTS);
+            renderEvents(upcoming);
+        };
+
+        // "Next stated meeting" cards: one for C.O. Jones (2nd Thursday), one for the Commandery (3rd Thursday)
+        const renderNextMeetings = () => {
+            const box = document.getElementById('next-meetings');
+            if (!box) return;
+            const now = Date.now();
+            const upcoming = generateMeetings().filter(e => e.body && e.end.getTime() > now);
+            const cards = [2, 3].map(week => upcoming.find(e => e.week === week)).filter(Boolean)
+                .sort((a, b) => a.start - b.start);   // soonest on the left
+            box.innerHTML = cards.map(e => {
+                const when = e.start.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+                return `
+                    <div class="bg-[#2d3748] rounded-2xl p-6 shadow-xl text-center border-t-4 border-yellow-500">
+                        <p class="text-sm font-semibold uppercase tracking-wider text-gray-400">Next Stated Meeting</p>
+                        <p class="text-2xl font-bold text-yellow-500 mt-2">${escapeHtml(e.body)}</p>
+                        <p class="text-lg text-white mt-2">${when}<br>${formatTime(hhmm(e.start))}</p>
+                        ${e.holiday ? `<p class="mt-1 text-sm font-semibold text-yellow-400">&#9888; ${e.holiday}: please confirm before attending</p>` : ''}
+                        <p class="text-sm text-gray-400 mt-3">${escapeHtml(e.note)}</p>
+                    </div>`;
+            }).join('');
+        };
+
+        renderNextMeetings();
+        window.addEventListener('load', loadEvents);
+        // --- CALENDAR LOGIC END ---
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Fade-in sections as they scroll into view
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { root: null, rootMargin: '0px', threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(section => observer.observe(section));
+    </script>
+    <script src="assets/site.js"></script>
+</body>
+</html>

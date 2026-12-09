@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pay Dues, Fees and Donations - York Rite Leander</title>
+    <meta name="description" content="Pay C.O. Jones Chapter No. 141 and C.O. Jones Council No. 86 annual dues, degree fees, or make a donation online with PayPal or a card.">
+    <link rel="canonical" href="https://yorkriteleander.org/pay/">
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#1a202c">
+    <meta property="og:title" content="Pay Dues, Fees and Donations - York Rite Leander">
+    <meta property="og:description" content="Chapter and Council dues, degree fees, and donations, paid online.">
+    <meta property="og:url" content="https://yorkriteleander.org/pay/">
+    <meta property="og:image" content="https://yorkriteleander.org/assets/share.jpg">
+    <link rel="stylesheet" href="../assets/site.css">
+    <style>
+        body { background-color: #1a202c; color: #e2e8f0; }
+        .pay-wrap { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+        .pay-card { background: #2d3748; border-radius: 1rem; padding: 1.5rem; margin-top: 1.5rem; }
+        @media (min-width: 640px) { .pay-card { padding: 2rem; } }
+        .pay-card h2 { font-size: 1.5rem; font-weight: 700; color: #eab308; margin-bottom: .25rem; }
+        .pay-step { font-size: .95rem; font-weight: 700; color: #9ca3af; letter-spacing: .04em; text-transform: uppercase; }
+        .pay-help { color: #cbd5e1; font-size: 1.05rem; margin-bottom: 1rem; }
+
+        .opt-group + .opt-group { margin-top: 1.25rem; }
+        .opt-group-title { font-weight: 700; font-size: 1.1rem; color: #fff; margin-bottom: .5rem; }
+        .opt { display: flex; align-items: center; gap: .9rem; background: #1a202c; border: 2px solid #4b5563;
+               border-radius: .75rem; padding: .9rem 1rem; cursor: pointer; font-size: 1.1rem; }
+        .opt + .opt { margin-top: .5rem; }
+        .opt:hover { border-color: #ca8a04; }
+        .opt input { width: 1.4rem; height: 1.4rem; accent-color: #eab308; flex-shrink: 0; }
+        .opt .opt-name { flex: 1; color: #f1f5f9; }
+        .opt .opt-amt { font-weight: 700; color: #facc15; white-space: nowrap; }
+        .opt:has(input:checked) { border-color: #eab308; background: #111827; }
+
+        .field { margin-top: 1rem; }
+        .field label { display: block; font-weight: 700; color: #fff; margin-bottom: .35rem; font-size: 1.05rem; }
+        .field .hint { font-weight: 400; color: #9ca3af; }
+        .field input, .field select, .field textarea {
+            width: 100%; padding: .8rem; border-radius: .5rem; background: #1a202c; color: #fff;
+            border: 2px solid #4b5563; font-size: 1.1rem; font-family: inherit; }
+        .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: #eab308; }
+        .field input[aria-invalid="true"], .field select[aria-invalid="true"] { border-color: #f87171; }
+        .err { color: #fca5a5; font-size: 1rem; margin-top: .3rem; }
+        .money { position: relative; }
+        .money span { position: absolute; left: .85rem; top: 50%; transform: translateY(-50%); color: #9ca3af; font-size: 1.1rem; }
+        .money input { padding-left: 1.8rem; }
+        .two-col { display: grid; gap: 0 1rem; }
+        @media (min-width: 640px) { .two-col { grid-template-columns: 1fr 1fr; } }
+
+        .cover { display: flex; gap: .9rem; align-items: flex-start; background: #1a202c; border: 2px solid #eab308;
+                 border-radius: .75rem; padding: 1rem; cursor: pointer; font-size: 1.1rem; }
+        .cover input { width: 1.4rem; height: 1.4rem; margin-top: .15rem; accent-color: #eab308; flex-shrink: 0; }
+        .summary { width: 100%; margin-top: 1.25rem; font-size: 1.15rem; border-collapse: collapse; }
+        .summary td { padding: .45rem 0; }
+        .summary td:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+        .summary tr.total td { border-top: 2px solid #4b5563; padding-top: .7rem; font-weight: 700; color: #facc15; font-size: 1.3rem; }
+
+        #paypal-buttons { margin-top: 1.5rem; min-height: 3rem; }
+        .notice { border-radius: .75rem; padding: 1rem 1.1rem; margin-top: 1rem; font-size: 1.05rem; }
+        .notice-warn { background: #422006; border: 2px solid #ca8a04; color: #fef3c7; }
+        .notice-bad { background: #450a0a; border: 2px solid #f87171; color: #fee2e2; }
+        .notice-good { background: #052e16; border: 2px solid #4ade80; color: #dcfce7; }
+        .test-banner { background: #ca8a04; color: #111827; text-align: center; font-weight: 700; padding: .5rem 1rem; }
+        .in-person { color: #cbd5e1; font-size: 1.05rem; }
+        .in-person strong { color: #fff; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:rounded-lg focus:bg-yellow-500 focus:px-4 focus:py-2 focus:font-bold focus:text-gray-900">Skip to main content</a>
+
+    <div id="test-banner" class="test-banner" hidden>TEST MODE: payments on this page use PayPal Sandbox. No real money moves.</div>
+
+    <!-- Site navigation (same on every page) -->
+    <header class="bg-[#2d3748] shadow-lg sticky top-0 w-full z-50">
+        <nav class="mx-auto max-w-[1200px] px-3 sm:px-4 py-3 flex justify-between items-center" aria-label="Main">
+            <a href="../" class="flex items-center gap-2 sm:gap-3 text-lg sm:text-2xl xl:text-3xl font-bold text-yellow-500 hover:text-yellow-400 transition-colors duration-300">
+                <img src="../assets/logo-emblems.png" alt="" width="137" height="50" class="h-7 sm:h-10 xl:h-12 w-auto shrink-0">
+                <span class="whitespace-nowrap">York Rite Leander</span>
+            </a>
+            <div class="hidden lg:flex items-center gap-4 xl:gap-6">
+                <a href="../" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Home</a>
+                <a href="../chapter/" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Chapter</a>
+                <a href="../council/" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Council</a>
+                <a href="../commandery/" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Commandery</a>
+                <a href="../#calendar" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Events</a>
+                <a href="../#contact" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Contact</a>
+                <a href="../YorkRitePetition.pdf" target="_blank" rel="noopener" class="text-base xl:text-lg font-semibold transition-colors duration-300 text-white hover:text-yellow-400">Join</a>
+            </div>
+            <button id="menu-btn" type="button" class="lg:hidden flex items-center gap-2 rounded-lg border border-gray-500 px-3 py-2 text-white font-semibold" aria-controls="mobile-menu" aria-expanded="false" aria-label="Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                <span class="hidden min-[400px]:inline">Menu</span>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="lg:hidden hidden bg-[#2d3748] px-4 pb-2 border-t border-gray-700">
+            <a href="../" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Home</a>
+            <a href="../chapter/" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Chapter</a>
+            <a href="../council/" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Council</a>
+            <a href="../commandery/" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Commandery</a>
+            <a href="../#calendar" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Events</a>
+            <a href="../#contact" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Contact</a>
+            <a href="../YorkRitePetition.pdf" target="_blank" rel="noopener" class="block py-3 text-lg font-semibold border-b border-gray-700 last:border-b-0 text-white hover:text-yellow-400">Join</a>
+        </div>
+    </header>
+
+    <main id="main" class="pay-wrap">
+        <h1 class="text-4xl font-bold text-yellow-500">Dues, Fees and Donations</h1>
+        <p class="pay-help mt-4">C.O. Jones Chapter No. 141 and C.O. Jones Council No. 86. Pay with a PayPal account or any debit or credit card. You don't need a PayPal account.</p>
+        <p class="pay-help">Leander Commandery dues are paid from the <a href="../" class="text-yellow-400 underline">home page</a>.</p>
+
+        <form id="pay-form" novalidate>
+            <!-- Step 1 -->
+            <section class="pay-card" aria-labelledby="step1">
+                <p class="pay-step">Step 1</p>
+                <h2 id="step1">What are you paying?</h2>
+                <div id="item-list"></div>
+                <div id="donation-fields" hidden>
+                    <div class="two-col">
+                        <div class="field">
+                            <label for="don-amount">Donation amount</label>
+                            <div class="money"><span aria-hidden="true">$</span><input id="don-amount" type="text" inputmode="decimal" autocomplete="off" placeholder="25.00"></div>
+                            <p class="err" id="don-amount-err" hidden></p>
+                        </div>
+                        <div class="field">
+                            <label for="don-body">Donate to</label>
+                            <select id="don-body">
+                                <option value="Chapter">C.O. Jones Chapter No. 141</option>
+                                <option value="Council">C.O. Jones Council No. 86</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <p class="err" id="item-err" hidden></p>
+            </section>
+
+            <!-- Step 2 -->
+            <section class="pay-card" aria-labelledby="step2">
+                <p class="pay-step">Step 2</p>
+                <h2 id="step2">Who is this for?</h2>
+                <p class="pay-help" id="who-help">The name of the Companion the payment is for, so the Secretary/Recorder can credit the right member.</p>
+                <div class="field">
+                    <label for="member-name">Full name</label>
+                    <input id="member-name" type="text" autocomplete="name">
+                    <p class="err" id="member-name-err" hidden></p>
+                </div>
+                <div class="two-col">
+                    <div class="field">
+                        <label for="member-email">Email</label>
+                        <input id="member-email" type="email" autocomplete="email">
+                        <p class="err" id="member-email-err" hidden></p>
+                    </div>
+                    <div class="field">
+                        <label for="member-phone">Phone <span class="hint">(optional)</span></label>
+                        <input id="member-phone" type="tel" autocomplete="tel">
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="member-note">Note <span class="hint">(optional, such as "paying for my father")</span></label>
+                    <textarea id="member-note" rows="2" maxlength="300"></textarea>
+                </div>
+            </section>
+
+            <!-- Step 3 -->
+            <section class="pay-card" aria-labelledby="step3">
+                <p class="pay-step">Step 3</p>
+                <h2 id="step3">Review and pay</h2>
+                <label class="cover" for="cover-fee">
+                    <input id="cover-fee" type="checkbox" checked>
+                    <span id="cover-text">Add the processing fee so the full amount reaches the body.</span>
+                </label>
+                <table class="summary" aria-live="polite">
+                    <tbody>
+                        <tr><td id="sum-item-name">Choose an item above</td><td id="sum-item-amt">$0.00</td></tr>
+                        <tr id="sum-fee-row"><td>Processing fee</td><td id="sum-fee-amt">$0.00</td></tr>
+                        <tr class="total"><td>Total</td><td id="sum-total">$0.00</td></tr>
+                    </tbody>
+                </table>
+                <p class="err" id="form-err" role="alert" hidden></p>
+                <div id="paypal-buttons"></div>
+                <div id="pay-status" role="status"></div>
+            </section>
+        </form>
+
+        <section class="pay-card in-person" aria-labelledby="inperson">
+            <h2 id="inperson">Paying another way</h2>
+            <p class="mt-2">You can pay in person at a stated meeting with cash or a personal check, with no processing fee. Checks can also be mailed to:</p>
+            <p class="mt-3"><strong>C.O. Jones York Rite</strong><br>P.O. Box 2201<br>Leander, TX 78646</p>
+        </section>
+    </main>
+
+    <footer class="bg-[#1a202c] py-8 text-center text-gray-400 border-t border-gray-700">
+        <p>&copy; <span id="year">2027</span> York Rite Leander. All rights reserved.</p>
+        <p class="mt-2">Proudly serving the Leander, Texas community.</p>
+    </footer>
+
+    <script src="../assets/site.js"></script>
+    <script>
+    /* ================= SETTINGS: edit these ================= */
+    const CONFIG = {
+        // PayPal REST app Client ID. "test" = PayPal's public sandbox demo.
+        // Replace with your Sandbox Client ID to test, then the Live Client ID to go live.
+        clientId: 'test',
+        sandbox: true,                 // set to false with the Live Client ID
+
+        // PayPal's rate for this account (US standard Checkout: 3.49% + $0.49).
+        feePercent: 3.49,
+        feeFixed: 0.49,
+
+        // Formspree form that emails the Secretary/Recorder a copy of each payment.
+        // Leave '' to skip (PayPal still emails the account owner).
+        notifyFormspree: '',
+
+        duesYear: '2027',
+    };
+
+    // Items. "amount" is what the body receives.
+    const ITEMS = [
+        { group: 'Annual dues', id: 'dues-chapter', name: 'Chapter annual dues', body: 'Chapter 141', amount: 42.00 },
+        { group: 'Annual dues', id: 'dues-council', name: 'Council annual dues', body: 'Council 86', amount: 42.00 },
+        { group: 'Annual dues', id: 'dues-both', name: 'Chapter and Council annual dues', body: 'Chapter 141 + Council 86', amount: 84.00 },
+        { group: 'Degree fees', id: 'degree-ra', name: 'Royal Arch degree fee', body: 'Chapter 141', amount: 160.00 },
+        { group: 'Degree fees', id: 'degree-rsm', name: 'Royal and Select Master degree fee', body: 'Council 86', amount: 160.00 },
+        { group: 'Degree fees', id: 'degree-both', name: 'Royal Arch, Royal and Select Master degree fees', body: 'Chapter 141 + Council 86', amount: 320.00 },
+        { group: 'Donation', id: 'donation', name: 'Donation', body: '', amount: null },
+    ];
+    /* ======================================================= */
+
+    const $ = (id) => document.getElementById(id);
+    const money = (cents) => '$' + (cents / 100).toFixed(2);
+    const toCents = (d) => Math.round(d * 100);
+    const BPS = Math.round(CONFIG.feePercent * 100);   // 3.49% -> 349 basis points
+    const FIXED = toCents(CONFIG.feeFixed);
+
+    // PayPal's fee on a payment of `cents`, rounded to the nearest cent.
+    const paypalFee = (cents) => Math.floor((cents * BPS + 5000) / 10000) + FIXED;
+
+    // Smallest total so that total - fee >= net.
+    function grossUp(net) {
+        let g = Math.ceil((net + FIXED) * 10000 / (10000 - BPS)) - 2;
+        while (g - paypalFee(g) < net) g++;
+        return g;
+    }
+
+    $('year').textContent = new Date().getFullYear();
+    if (CONFIG.sandbox) $('test-banner').hidden = false;
+
+    // Build item list
+    const list = $('item-list');
+    let lastGroup = null, groupEl = null;
+    ITEMS.forEach(it => {
+        if (it.group !== lastGroup) {
+            groupEl = document.createElement('fieldset');
+            groupEl.className = 'opt-group';
+            const lg = document.createElement('legend');
+            lg.className = 'opt-group-title';
+            lg.textContent = it.group === 'Annual dues' ? `Annual dues (${CONFIG.duesYear})` : it.group;
+            groupEl.appendChild(lg);
+            list.appendChild(groupEl);
+            lastGroup = it.group;
+        }
+        const label = document.createElement('label');
+        label.className = 'opt';
+        label.innerHTML = `<input type="radio" name="item" value="${it.id}"><span class="opt-name"></span><span class="opt-amt"></span>`;
+        label.querySelector('.opt-name').textContent = it.name;
+        label.querySelector('.opt-amt').textContent = it.amount ? money(toCents(it.amount)) : 'You choose';
+        groupEl.appendChild(label);
+    });
+
+    // Read the current choice
+    function current() {
+        const picked = document.querySelector('input[name="item"]:checked');
+        if (!picked) return null;
+        const it = ITEMS.find(i => i.id === picked.value);
+        let net = it.amount ? toCents(it.amount) : null, body = it.body, name = it.name;
+        if (it.id === 'donation') {
+            const raw = $('don-amount').value.replace(/[$,\s]/g, '');
+            net = /^\d+(\.\d{1,2})?$/.test(raw) ? toCents(parseFloat(raw)) : null;
+            body = $('don-body').value === 'Chapter' ? 'Chapter 141' : 'Council 86';
+            name = `Donation to ${$('don-body').value === 'Chapter' ? 'C.O. Jones Chapter No. 141' : 'C.O. Jones Council No. 86'}`;
+        } else if (it.group === 'Annual dues') {
+            name = `${it.name} ${CONFIG.duesYear}`;
+        }
+        const cover = $('cover-fee').checked;
+        const total = net ? (cover ? grossUp(net) : net) : 0;
+        return { it, net, body, name, cover, total, feeAdded: net && cover ? total - net : 0 };
+    }
+
+    function render() {
+        const c = current();
+        $('donation-fields').hidden = !(c && c.it.id === 'donation');
+        if (!c || !c.net) {
+            $('sum-item-name').textContent = c ? c.name : 'Choose an item above';
+            $('sum-item-amt').textContent = '$0.00';
+            $('sum-fee-amt').textContent = '$0.00';
+            $('sum-total').textContent = '$0.00';
+            $('cover-text').textContent = 'Add the processing fee so the full amount reaches the body.';
+            return;
+        }
+        const fee = grossUp(c.net) - c.net;
+        const who = c.body.includes('+') ? 'the Chapter and Council' : (c.body.startsWith('Chapter') ? 'the Chapter' : 'the Council');
+        $('cover-text').textContent = `Add ${money(fee)} to cover PayPal's processing fee, so ${who} receives the full ${money(c.net)}.`;
+        $('sum-item-name').textContent = c.name;
+        $('sum-item-amt').textContent = money(c.net);
+        $('sum-fee-row').hidden = !c.cover;
+        $('sum-fee-amt').textContent = money(c.feeAdded);
+        $('sum-total').textContent = money(c.total);
+    }
+
+    function showErr(id, msg) {
+        const el = $(id + '-err'), input = $(id);
+        if (el) { el.textContent = msg || ''; el.hidden = !msg; }
+        if (input) input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    }
+
+    function validate() {
+        const c = current();
+        let ok = true;
+        $('item-err').hidden = !!c;
+        if (!c) { $('item-err').textContent = 'Choose what you are paying for.'; ok = false; }
+        if (c && c.it.id === 'donation') {
+            const bad = !c.net || c.net < 100;
+            showErr('don-amount', bad ? 'Enter an amount of at least $1.00, like 25 or 25.00.' : '');
+            if (bad) ok = false;
+        }
+        const nm = $('member-name').value.trim();
+        showErr('member-name', nm.length < 2 ? 'Enter the member\'s full name.' : '');
+        if (nm.length < 2) ok = false;
+        const em = $('member-email').value.trim();
+        const badEmail = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);
+        showErr('member-email', badEmail ? 'Enter an email address for the receipt.' : '');
+        if (badEmail) ok = false;
+        return ok;
+    }
+
+    document.querySelectorAll('input[name="item"]').forEach(r => r.addEventListener('change', render));
+    ['don-amount', 'don-body', 'cover-fee'].forEach(id => $(id).addEventListener('input', render));
+    $('cover-fee').addEventListener('change', render);
+
+    // Links can preselect an item: /pay/?item=dues-chapter or /pay/?item=donation&body=Council
+    const qs = new URLSearchParams(location.search);
+    const pre = document.querySelector(`input[name="item"][value="${CSS.escape(qs.get('item') || '')}"]`);
+    if (pre) pre.checked = true;
+    if (qs.get('body') === 'Council' || qs.get('body') === 'Chapter') $('don-body').value = qs.get('body');
+    render();
+
+    // Short text PayPal shows on the transaction (max 127 chars)
+    const clip = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
+
+    function details(c) {
+        return {
+            item: c.name,
+            body: c.body,
+            amount_for_body: money(c.net),
+            fee_added: money(c.feeAdded),
+            total_charged: money(c.total),
+            member_name: $('member-name').value.trim(),
+            member_email: $('member-email').value.trim(),
+            member_phone: $('member-phone').value.trim(),
+            note: $('member-note').value.trim(),
+        };
+    }
+
+    async function notify(data) {
+        if (!CONFIG.notifyFormspree) return;
+        try {
+            await fetch(CONFIG.notifyFormspree, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({ _subject: `Payment: ${data.item} - ${data.member_name}`, ...data }),
+            });
+        } catch (e) { /* PayPal still emails the account owner */ }
+    }
+
+    function status(kind, html) {
+        $('pay-status').innerHTML = `<div class="notice notice-${kind}">${html}</div>`;
+    }
+
+    // Load PayPal
+    const sdk = document.createElement('script');
+    sdk.src = `https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(CONFIG.clientId)}&currency=USD&intent=capture&components=buttons&enable-funding=card&disable-funding=paylater,venmo`;
+    sdk.onerror = () => status('bad', 'The PayPal checkout could not load. Check your connection and refresh the page, or pay in person.');
+    sdk.onload = () => {
+        paypal.Buttons({
+            style: { layout: 'vertical', shape: 'rect', label: 'pay', height: 48 },
+            onClick(data, actions) {
+                $('form-err').hidden = true;
+                if (!validate()) {
+                    $('form-err').textContent = 'Please fix the items marked above, then try again.';
+                    $('form-err').hidden = false;
+                    return actions.reject();
+                }
+                return actions.resolve();
+            },
+            createOrder(data, actions) {
+                const c = current();
+                const v = (cents) => (cents / 100).toFixed(2);
+                const items = [{
+                    name: clip(c.name, 127),
+                    description: clip(`${c.body} | ${$('member-name').value.trim()}`, 127),
+                    unit_amount: { currency_code: 'USD', value: v(c.net) },
+                    quantity: '1',
+                    category: c.it.id === 'donation' ? 'DONATION' : 'DIGITAL_GOODS',
+                }];
+                if (c.feeAdded) items.push({
+                    name: 'Processing fee (optional, covered by payer)',
+                    unit_amount: { currency_code: 'USD', value: v(c.feeAdded) },
+                    quantity: '1', category: 'DIGITAL_GOODS',
+                });
+                return actions.order.create({
+                    intent: 'CAPTURE',
+                    purchase_units: [{
+                        description: clip(`${c.name} - ${$('member-name').value.trim()}`, 127),
+                        custom_id: clip(`${c.it.id}|${c.body}|${$('member-name').value.trim()}`, 127),
+                        amount: {
+                            currency_code: 'USD', value: v(c.total),
+                            breakdown: { item_total: { currency_code: 'USD', value: v(c.total) } },
+                        },
+                        items,
+                    }],
+                    application_context: { shipping_preference: 'NO_SHIPPING', brand_name: 'C.O. Jones York Rite' },
+                });
+            },
+            async onApprove(data, actions) {
+                status('warn', 'Finishing your payment. Please don\'t close this page.');
+                try {
+                    const order = await actions.order.capture();
+                    const cap = order?.purchase_units?.[0]?.payments?.captures?.[0];
+                    if (!cap || cap.status !== 'COMPLETED') throw new Error(cap ? cap.status : 'no capture');
+                    const c = current();
+                    const d = details(c);
+                    const brk = cap.seller_receivable_breakdown || {};
+                    d.paypal_transaction_id = cap.id;
+                    d.paypal_fee = brk.paypal_fee ? '$' + brk.paypal_fee.value : 'not reported';
+                    d.net_received = brk.net_amount ? '$' + brk.net_amount.value : 'not reported';
+                    d.payer_paypal_email = order?.payer?.email_address || '';
+                    notify(d);
+                    status('good', `<strong>Thank you, payment received.</strong><br>${d.item}: ${d.total_charged}.<br>Confirmation number: ${cap.id}. PayPal will email a receipt to you.`);
+                    $('paypal-buttons').hidden = true;
+                    document.querySelectorAll('#pay-form input, #pay-form select, #pay-form textarea').forEach(el => el.disabled = true);
+                } catch (e) {
+                    status('bad', 'The payment did not go through and you were not charged. Please try again, or pay in person.');
+                }
+            },
+            onCancel() { status('warn', 'Payment canceled. Nothing was charged.'); },
+            onError() { status('bad', 'Something went wrong with PayPal. You were not charged. Please refresh and try again.'); },
+        }).render('#paypal-buttons');
+    };
+    document.body.appendChild(sdk);
+    </script>
+</body>
+</html>

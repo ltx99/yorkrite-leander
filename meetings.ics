@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//York Rite Leander//Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:York Rite Leander Meetings
+X-WR-TIMEZONE:America/Chicago
+X-WR-CALDESC:Regular meeting nights of the York Rite bodies in Leander\, Te
+ xas. https://yorkriteleander.org/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:chapter-stated@yorkriteleander.org
+DTSTAMP:20261009T200425Z
+DTSTART;TZID=America/Chicago:20261112T190000
+DTEND;TZID=America/Chicago:20261112T210000
+RRULE:FREQ=YEARLY;BYMONTH=1,3,5,7,9,11;BYDAY=2TH
+SUMMARY:C.O. Jones Chapter No. 141 Stated Meeting
+DESCRIPTION:Stated meeting of C.O. Jones Chapter No. 141\, Royal Arch Mason
+ s. 2nd Thursday of odd months.
+LOCATION:Leander Masonic Center\, 201 Sonny Dr\, Leander\, TX 78641
+END:VEVENT
+BEGIN:VEVENT
+UID:council-stated@yorkriteleander.org
+DTSTAMP:20261009T200425Z
+DTSTART;TZID=America/Chicago:20261210T190000
+DTEND;TZID=America/Chicago:20261210T210000
+RRULE:FREQ=YEARLY;BYMONTH=2,4,6,8,10,12;BYDAY=2TH
+SUMMARY:C.O. Jones Council No. 86 Stated Meeting
+DESCRIPTION:Stated meeting of C.O. Jones Council No. 86\, Cryptic Masons. 2
+ nd Thursday of even months.
+LOCATION:Leander Masonic Center\, 201 Sonny Dr\, Leander\, TX 78641
+END:VEVENT
+BEGIN:VEVENT
+UID:commandery-stated@yorkriteleander.org
+DTSTAMP:20261009T200425Z
+DTSTART;TZID=America/Chicago:20261015T190000
+DTEND;TZID=America/Chicago:20261015T210000
+RRULE:FREQ=MONTHLY;BYDAY=3TH
+SUMMARY:Leander Commandery No. 118 Stated Conclave
+DESCRIPTION:Stated conclave of Leander Commandery No. 118\, Knights Templar
+ . 3rd Thursday of every month.
+LOCATION:Leander Masonic Center\, 201 Sonny Dr\, Leander\, TX 78641
+END:VEVENT
+BEGIN:VEVENT
+UID:york-rite-practice@yorkriteleander.org
+DTSTAMP:20261009T200425Z
+DTSTART;TZID=America/Chicago:20261022T190000
+DTEND;TZID=America/Chicago:20261022T210000
+RRULE:FREQ=YEARLY;BYMONTH=1,2,3,4,5,6,7,8,9,10,12;BYDAY=4TH
+EXDATE;TZID=America/Chicago:20261224T190000,20311225T190000,20361225T190000
+ ,20371224T190000
+SUMMARY:York Rite Practice
+DESCRIPTION:York Rite practice night. 4th Thursday. No practice on Thanksgi
+ ving\, Christmas Eve or Christmas Day.
+LOCATION:Leander Masonic Center\, 201 Sonny Dr\, Leander\, TX 78641
+END:VEVENT
+END:VCALENDAR

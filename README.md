@@ -22,7 +22,7 @@ Go live with the new checkout:
 - [ ] Set the thank-you page (https://yorkriteleander.org/thank-you/) as the return URL on the Donate button in PayPal.
 
 Domain move cleanup:
-- [ ] Turn on Enforce HTTPS in Settings > Pages once GitHub issues the certificate.
+- [x] Turn on Enforce HTTPS in Settings > Pages once GitHub issues the certificate.
 - [ ] Verify yorkriteleander.org in GitHub account Settings > Pages (TXT record in Fastmail DNS).
 - [ ] Point the old cojonesyorkrite.org dues page at https://yorkriteleander.org/dues/.
 - [ ] Remove the old site files from Fastmail once the GitHub site has run without problems for a while.

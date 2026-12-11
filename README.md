@@ -18,5 +18,5 @@ Until the new checkout goes live, the site links to `dues/`, which uses the exis
 ## To do
 
 - [ ] Switch `pay/index.html` to the Live PayPal Client ID (`sandbox: false`) and run one small real payment.
-- [ ] Point the home page Pay Dues buttons and the Chapter/Council Donate buttons at `pay/` instead of `dues/`, and remove the `noindex` tag from `pay/index.html`.
+- [ ] Point the home page Pay Dues buttons and the Chapter/Council Pay Dues and Donate buttons at `pay/` instead of `dues/`, and remove the `noindex` tag from `pay/index.html`.
 - [ ] Set the thank-you page as the return URL on the PayPal Donate button.
